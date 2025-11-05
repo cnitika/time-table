@@ -1,0 +1,2 @@
+# Faddu Advanced Tracker\n\nThis is an interactive Timetable and To-Do List Tracker with a motivational reward system. \n\n## Features\n- Custom To-Do List Input\n- Interactive Timetable\n- Motivational Quotes and Stickers on task completion\n- Progress and Streak Tracking\n\n## Deployment\nTo deploy this on GitHub Pages, simply upload the  file to a repository and enable GitHub Pages for the main branch.
+# time-table
